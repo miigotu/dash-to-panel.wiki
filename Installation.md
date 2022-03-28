@@ -50,7 +50,7 @@ sudo apt install make -y;
 
 #-- Install Extension ------------------------------------
 make install;
-gnome-extensions enable "dash-to-panel@jderose9.github.com";
+gnome-extensions enable "dash-to-panel@miigotu.github.com";
 busctl --user call "org.gnome.Shell" "/org/gnome/Shell" "org.gnome.Shell" "Eval" "s" 'Meta.restart("Restarting…")';
 
 #-- Remove Temporary Folder ------------------------------------
